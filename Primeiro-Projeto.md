@@ -33,3 +33,29 @@ namespace HelloWorld
 ```
 
 É perceptivel que a sintaxe é bem parecida com a de C. Apesar da função _Main_ estar dentro de um pouco mais de outras coisas que a de C, ainda é facil de entender que o que estiver escrito ali é o que vai ser executado quando o codigo for executado. Em C# **funções** são chamadas de **métodos**, e a partir de agora ambas as palavras serão usadas com o mesmo significado.
+
+Existem várias palavras novas, e com o tempo a cada uma será dada a sua devida importancia, porém algumas são de assuntos que nao serão tratados nesse tutorial. Por enquanto pode-se encarar tudo como um macaco para que as coisas funcionem. Até o final tudo fará sentido.
+
+Para que seja printado alguma coisa no console basta que o método main execute a seguinte linha de código:
+
+```cs
+Console.Write("Hello World!");
+```
+
+Pode-se perceber que quando se comeca a digitar algo aparecem diversas sugestoes, esse é o Visual Studio e seu _Intellisense_ em ação. **TAB**, **ESPAÇO** ou **ENTER** completam com a sugestão dada, que pode ser simplesmente ignorada se continuar digitando. O _Intellisense_ será muito útil pra saber os possiveis metodos a se usar em diversos momentos.
+
+Aperte F5 ou a setinha verde para rodar o programa... 
+
+Ele deve ter sumido antes de dar para ler o output. Adicione: 
+
+```cs
+// Acochambração analoga ao do scanf() no final...
+Console.Read();
+```
+
+A seguinte saída é a esperada:
+![](https://github.com/ITAbits/treinamento-csharp/blob/master/img/helloworld.png)
+
+Pronto! O primeiro projeto em C#, o clássico gello world.
+
+Você deve ter percebido que o analogo em C# do printf() é o Console.Write() e do scanf() o Console.Read(). Durante o resto do tutorial serão mostradas as outras principais diferenças na sintaxe.
